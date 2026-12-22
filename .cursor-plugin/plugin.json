@@ -1,0 +1,11 @@
+{
+  "name": "spaceboy",
+  "description": "Teaches your coding agent to build and ship native iPhone, Android and web apps on one backend with the spaceboy CLI.",
+  "version": "0.1.0",
+  "author": { "name": "Spaceboy" },
+  "homepage": "https://spaceboy.ai",
+  "repository": "https://github.com/spaceboy-ai/cli",
+  "license": "MIT",
+  "keywords": ["spaceboy", "ios", "android", "swiftui", "kotlin", "backend", "deploy"],
+  "logo": "assets/logo.svg"
+}

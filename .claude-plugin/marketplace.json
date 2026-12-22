@@ -1,0 +1,15 @@
+{
+  "name": "spaceboy",
+  "description": "The Spaceboy plugin: build and ship native iPhone, Android and web apps on one backend with the spaceboy CLI.",
+  "owner": {
+    "name": "Spaceboy",
+    "url": "https://spaceboy.ai"
+  },
+  "plugins": [
+    {
+      "name": "spaceboy",
+      "source": "./",
+      "description": "Teaches your coding agent to build and ship native iPhone, Android and web apps on one backend with the spaceboy CLI."
+    }
+  ]
+}
